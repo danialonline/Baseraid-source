@@ -13,7 +13,7 @@
     <maven.compiler.release>25</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <!-- Change this to the exact Paper API version you target (26.3 build) -->
-    <paper.version>26.3-R0.1-SNAPSHOT</paper.version>
+    <paper.version>[26.3.build,)</paper.version>
   </properties>
 
   <repositories>
