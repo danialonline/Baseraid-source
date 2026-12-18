@@ -1,0 +1,17 @@
+claim:
+  radius: 16            # square radius around the spot where /base claim is run (full height)
+  max-per-player: 1
+
+raid:
+  # If true, a base can't be TNT'd while its owner and all trusted members are offline.
+  owner-offline-protection: false
+
+pumpkin:
+  # Carved pumpkins can only be worn by players with baseraid.pumpkin
+  restricted: true
+
+interrogation:
+  range: 5.0
+  duration-seconds: 30
+  max-items: 3          # max item stacks that can be taken per interrogation
+  cooldown-seconds: 300 # per interrogator

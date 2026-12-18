@@ -1,0 +1,22 @@
+name: BaseRaid
+version: 1.0.0
+main: dev.baseraid.BaseRaid
+api-version: "26.1"
+description: TNT-only base protection and raiding, pumpkin helmet restriction, player interrogation and loot transfer.
+commands:
+  base:
+    description: Manage your protected base
+    usage: /base <claim|unclaim|trust|untrust|info> [player]
+  interrogate:
+    description: Interrogate a nearby player
+    usage: /interrogate <player|release>
+permissions:
+  baseraid.bypass:
+    description: Ignore base protection
+    default: op
+  baseraid.pumpkin:
+    description: May wear a carved pumpkin as a helmet
+    default: op
+  baseraid.interrogate:
+    description: May interrogate other players
+    default: op
